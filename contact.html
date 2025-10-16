@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Paseo Preschool</title>
+    <meta name="description" content="Contact Paseo Preschool in Klipspruit West, Johannesburg. Find our address, phone number, and a map to our campus. We look forward to hearing from you.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="index.html" class="flex-shrink-0">
+                <img src="https://res.cloudinary.com/dtwmyyf3b/image/upload/w_150,h_150,c_fill,ar_1:1/119730723_102336658294878_8814253001623805711_n_zn2u7y.jpg" alt="Paseo Preschool Logo" class="h-14 w-14 rounded-full">
+            </a>
+            <!-- Desktop Navigation -->
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="index.html" class="nav-link" data-page="index">Home</a>
+                <a href="about.html" class="nav-link" data-page="about">About Us</a>
+                <a href="classes.html" class="nav-link" data-page="classes">Classes</a>
+                <a href="parent-info.html" class="nav-link" data-page="parent-info">Parent Info</a>
+                <a href="gallery.html" class="nav-link" data-page="gallery">Gallery</a>
+                <a href="admissions.html" class="nav-link" data-page="admissions">Admissions</a>
+                <a href="contact.html" class="nav-link" data-page="contact">Contact</a>
+            </div>
+            <a href="contact.html" class="hidden md:block bg-blue-500 text-white px-5 py-2 rounded-full font-semibold hover:bg-blue-600 transition">Book a Visit</a>
+            <button id="mobile-menu-button" class="md:hidden">
+                <i data-lucide="menu" class="text-blue-600 h-7 w-7"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 bg-white z-[60] flex flex-col items-center justify-center transition-transform duration-300 ease-in-out transform translate-x-full">
+        <button id="close-menu-button" class="absolute top-6 right-6">
+            <i data-lucide="x" class="text-blue-600 h-8 w-8"></i>
+        </button>
+        <div class="flex flex-col text-center space-y-6">
+            <a href="index.html" class="text-2xl font-semibold nav-link" data-page="index">Home</a>
+            <a href="about.html" class="text-2xl font-semibold nav-link" data-page="about">About Us</a>
+            <a href="classes.html" class="text-2xl font-semibold nav-link" data-page="classes">Classes</a>
+            <a href="parent-info.html" class="text-2xl font-semibold nav-link" data-page="parent-info">Parent Info</a>
+            <a href="gallery.html" class="text-2xl font-semibold nav-link" data-page="gallery">Gallery</a>
+            <a href="admissions.html" class="text-2xl font-semibold nav-link" data-page="admissions">Admissions</a>
+            <a href="contact.html" class="text-2xl font-semibold nav-link" data-page="contact">Contact</a>
+            <a href="admissions.html" class="mt-8 block bg-yellow-400 text-white px-8 py-3 rounded-full font-semibold hover:bg-yellow-500 transition">Enroll Today</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- Page Header -->
+        <section class="bg-yellow-50 py-16">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-4xl font-bold text-yellow-800 scroll-animate">Get In Touch</h1>
+                <p class="text-lg text-gray-600 mt-2 scroll-animate" style="transition-delay: 100ms;">We're here to help. Contact us with any questions or to schedule your visit.</p>
+            </div>
+        </section>
+
+        <!-- Contact Info and Form -->
+        <section class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="grid lg:grid-cols-5 gap-12">
+                    <!-- Contact Info -->
+                    <div class="lg:col-span-2 space-y-8 scroll-animate">
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 bg-blue-100 text-blue-600 rounded-full h-12 w-12 flex items-center justify-center"><i data-lucide="map-pin"></i></div>
+                            <div>
+                                <h3 class="text-xl font-bold">Address</h3>
+                                <p class="text-gray-600">42 St. Francis Street, Klipspruit West Ext 2, 1811</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 bg-blue-100 text-blue-600 rounded-full h-12 w-12 flex items-center justify-center"><i data-lucide="phone"></i></div>
+                            <div>
+                                <h3 class="text-xl font-bold">Phone</h3>
+                                <p class="text-gray-600">Office: 011 947 2087</p>
+                                <p class="text-gray-600">Cell: +27 82 468 8344</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 bg-blue-100 text-blue-600 rounded-full h-12 w-12 flex items-center justify-center"><i data-lucide="mail"></i></div>
+                            <div>
+                                <h3 class="text-xl font-bold">Email</h3>
+                                <p class="text-gray-600">school@paseo.org.za</p>
+                            </div>
+                        </div>
+                        <a href="https://wa.me/27824688344" target="_blank" class="inline-flex items-center justify-center w-full bg-green-500 text-white px-6 py-3 rounded-full text-lg font-semibold hover:bg-green-600 transition">
+                            <i data-lucide="message-circle" class="mr-3"></i> Chat on WhatsApp
+                        </a>
+                    </div>
+                    
+                    <!-- Contact Form -->
+                    <div class="lg:col-span-3 bg-gray-50 p-8 rounded-lg shadow-md scroll-animate" style="transition-delay: 100ms;">
+                        <h2 class="text-2xl font-bold mb-6">Send Us a Message</h2>
+                        <form id="contact-form">
+                            <div class="grid sm:grid-cols-2 gap-6 mb-6">
+                                <div>
+                                    <label for="name" class="block font-semibold mb-1">Your Name</label>
+                                    <input type="text" id="name" required class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-500">
+                                </div>
+                                <div>
+                                    <label for="email" class="block font-semibold mb-1">Your Email</label>
+                                    <input type="email" id="email" required class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-500">
+                                </div>
+                            </div>
+                             <div class="mb-6">
+                                <label for="child-age" class="block font-semibold mb-1">Child's Age</label>
+                                <input type="text" id="child-age" class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-500">
+                            </div>
+                            <div class="mb-6">
+                                <label for="message" class="block font-semibold mb-1">Message</label>
+                                <textarea id="message" rows="5" required class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-500"></textarea>
+                            </div>
+                            <div>
+                                <button type="submit" class="w-full bg-blue-500 text-white px-8 py-3 rounded-full text-lg font-semibold hover:bg-blue-600 transition">Submit Inquiry</button>
+                            </div>
+                        </form>
+                        <div id="form-success-message" class="hidden mt-6 text-center p-4 bg-yellow-100 text-yellow-800 font-semibold rounded-lg">
+                            Thank you! Your message has been sent. We will be in touch shortly.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map Section -->
+        <section>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3578.490795552341!2d27.87635631503088!3d-26.24584298341935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e95a12155555555%3A0x6b162f1a63c87515!2s42%20St%20Francis%20St%2C%20Klipspruit%20West%20Ext%202%2C%20Johannesburg%2C%201811!5e0!3m2!1sen!2sza!4v1668512345678!5m2!1sen!2sza" width="10-0%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="scroll-animate"></iframe>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="bg-blue-900 text-white">
+        <div class="container mx-auto px-6 py-12">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Paseo Preschool</h3>
+                    <p class="text-blue-200">Nurturing young hearts and minds in a Christ-centred community.</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="hover:text-yellow-300">Home</a></li>
+                        <li><a href="about.html" class="hover:text-yellow-300">About Us</a></li>
+                        <li><a href="classes.html" class="hover:text-yellow-300">Classes</a></li>
+                        <li><a href="admissions.html" class="hover:text-yellow-300">Admissions</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Contact Us</h3>
+                    <ul class="space-y-2 text-blue-200">
+                        <li><i data-lucide="map-pin" class="inline-block w-4 h-4 mr-2"></i>Klipspruit West, JHB</li>
+                        <li><i data-lucide="phone" class="inline-block w-4 h-4 mr-2"></i>011 947 2087</li>
+                        <li><i data-lucide="mail" class="inline-block w-4 h-4 mr-2"></i>school@paseo.org.za</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Scripture Verse</h3>
+                    <p class="text-blue-200 italic">"Train up a child in the way he should go; and when he is old, he will not depart from it."</p>
+                    <p class="text-sm mt-1">- Proverbs 22:6</p>
+                </div>
+            </div>
+            <div class="mt-8 border-t border-blue-800 pt-8 flex flex-col md:flex-row justify-between items-center text-center">
+                <p class="text-sm text-blue-200">&copy; <span id="year"></span> Paseo Preschool. All Rights Reserved.</p>
+                <div class="flex space-x-4 mt-4 md:mt-0">
+                    <a href="#" class="text-blue-200 hover:text-yellow-300"><i data-lucide="facebook"></i></a>
+                    <a href="#" class="text-blue-200 hover:text-yellow-300"><i data-lucide="instagram"></i></a>
+                    <a href="https://wa.me/27824688344" class="text-blue-200 hover:text-yellow-300"><i data-lucide="message-circle"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+

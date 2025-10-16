@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions | Paseo Preschool</title>
+    <meta name="description" content="Join the Paseo Preschool family. Learn about our simple admissions process and download the necessary application forms to enroll your child today.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="index.html" class="flex-shrink-0">
+                <img src="https://res.cloudinary.com/dtwmyyf3b/image/upload/w_150,h_150,c_fill,ar_1:1/119730723_102336658294878_8814253001623805711_n_zn2u7y.jpg" alt="Paseo Preschool Logo" class="h-14 w-14 rounded-full">
+            </a>
+            <!-- Desktop Navigation -->
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="index.html" class="nav-link" data-page="index">Home</a>
+                <a href="about.html" class="nav-link" data-page="about">About Us</a>
+                <a href="classes.html" class="nav-link" data-page="classes">Classes</a>
+                <a href="parent-info.html" class="nav-link" data-page="parent-info">Parent Info</a>
+                <a href="gallery.html" class="nav-link" data-page="gallery">Gallery</a>
+                <a href="admissions.html" class="nav-link" data-page="admissions">Admissions</a>
+                <a href="contact.html" class="nav-link" data-page="contact">Contact</a>
+            </div>
+            <a href="contact.html" class="hidden md:block bg-blue-500 text-white px-5 py-2 rounded-full font-semibold hover:bg-blue-600 transition">Book a Visit</a>
+            <button id="mobile-menu-button" class="md:hidden">
+                <i data-lucide="menu" class="text-blue-600 h-7 w-7"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 bg-white z-[60] flex flex-col items-center justify-center transition-transform duration-300 ease-in-out transform translate-x-full">
+        <button id="close-menu-button" class="absolute top-6 right-6">
+            <i data-lucide="x" class="text-blue-600 h-8 w-8"></i>
+        </button>
+        <div class="flex flex-col text-center space-y-6">
+            <a href="index.html" class="text-2xl font-semibold nav-link" data-page="index">Home</a>
+            <a href="about.html" class="text-2xl font-semibold nav-link" data-page="about">About Us</a>
+            <a href="classes.html" class="text-2xl font-semibold nav-link" data-page="classes">Classes</a>
+            <a href="parent-info.html" class="text-2xl font-semibold nav-link" data-page="parent-info">Parent Info</a>
+            <a href="gallery.html" class="text-2xl font-semibold nav-link" data-page="gallery">Gallery</a>
+            <a href="admissions.html" class="text-2xl font-semibold nav-link" data-page="admissions">Admissions</a>
+            <a href="contact.html" class="text-2xl font-semibold nav-link" data-page="contact">Contact</a>
+            <a href="admissions.html" class="mt-8 block bg-yellow-400 text-white px-8 py-3 rounded-full font-semibold hover:bg-yellow-500 transition">Enroll Today</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- Page Header -->
+        <section class="bg-blue-50 py-16">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-4xl font-bold text-blue-600 scroll-animate">Join Our Family</h1>
+                <p class="text-lg text-gray-600 mt-2 scroll-animate" style="transition-delay: 100ms;">Follow our simple steps to begin your journey at Paseo Preschool.</p>
+            </div>
+        </section>
+
+        <!-- Admissions Process -->
+        <section class="py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center mb-12 scroll-animate">Our Admissions Process</h2>
+                <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-8">
+                    <!-- Step 1 -->
+                    <div class="flex items-start space-x-4 scroll-animate">
+                        <div class="flex-shrink-0 bg-yellow-400 text-white rounded-full h-12 w-12 flex items-center justify-center font-bold text-xl">1</div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Submit an Inquiry</h3>
+                            <p class="text-gray-600">Start by filling out our <a href="contact.html" class="text-blue-600 font-semibold hover:underline">contact form</a> or giving us a call. We'd love to answer your initial questions.</p>
+                        </div>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="flex items-start space-x-4 scroll-animate" style="transition-delay: 100ms;">
+                        <div class="flex-shrink-0 bg-yellow-400 text-white rounded-full h-12 w-12 flex items-center justify-center font-bold text-xl">2</div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Book a School Visit</h3>
+                            <p class="text-gray-600">Schedule a visit to tour our facilities, meet our principal, and see our classrooms in action. This is the best way to experience the Paseo difference.</p>
+                        </div>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="flex items-start space-x-4 scroll-animate" style="transition-delay: 200ms;">
+                        <div class="flex-shrink-0 bg-yellow-400 text-white rounded-full h-12 w-12 flex items-center justify-center font-bold text-xl">3</div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Complete Enrollment Forms</h3>
+                            <p class="text-gray-600">Download and complete the application form and other required documents available in the section below.</p>
+                        </div>
+                    </div>
+                    <!-- Step 4 -->
+                    <div class="flex items-start space-x-4 scroll-animate" style="transition-delay: 300ms;">
+                        <div class="flex-shrink-0 bg-yellow-400 text-white rounded-full h-12 w-12 flex items-center justify-center font-bold text-xl">4</div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Pay Fees & Finalize</h3>
+                            <p class="text-gray-600">Submit your completed forms along with the registration and toiletry fees to secure your child's place at Paseo Preschool.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Downloadable Forms -->
+        <section class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6 text-center">
+                 <h2 class="text-3xl font-bold mb-8 scroll-animate">Downloadable Forms</h2>
+                 <div class="max-w-2xl mx-auto grid sm:grid-cols-2 gap-6">
+                    <div class="bg-white p-6 rounded-lg shadow-md scroll-animate">
+                        <i data-lucide="file-text" class="w-12 h-12 text-blue-600 mx-auto mb-4"></i>
+                        <h3 class="text-xl font-semibold mb-2">Application Form</h3>
+                        <a href="#" class="font-semibold text-blue-600 hover:underline">Download PDF</a>
+                    </div>
+                     <div class="bg-white p-6 rounded-lg shadow-md scroll-animate" style="transition-delay: 100ms;">
+                        <i data-lucide="book-marked" class="w-12 h-12 text-blue-600 mx-auto mb-4"></i>
+                        <h3 class="text-xl font-semibold mb-2">Fee Structure</h3>
+                        <a href="#" class="font-semibold text-blue-600 hover:underline">Download PDF</a>
+                    </div>
+                 </div>
+                 <div class="mt-12 scroll-animate" style="transition-delay: 200ms;">
+                     <a href="contact.html" class="bg-yellow-400 text-white px-8 py-3 rounded-full text-lg font-semibold hover:bg-yellow-500 transition">Ready to Apply? Contact Us!</a>
+                 </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="bg-blue-900 text-white">
+        <div class="container mx-auto px-6 py-12">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Paseo Preschool</h3>
+                    <p class="text-blue-200">Nurturing young hearts and minds in a Christ-centred community.</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="hover:text-yellow-300">Home</a></li>
+                        <li><a href="about.html" class="hover:text-yellow-300">About Us</a></li>
+                        <li><a href="classes.html" class="hover:text-yellow-300">Classes</a></li>
+                        <li><a href="admissions.html" class="hover:text-yellow-300">Admissions</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Contact Us</h3>
+                    <ul class="space-y-2 text-blue-200">
+                        <li><i data-lucide="map-pin" class="inline-block w-4 h-4 mr-2"></i>Klipspruit West, JHB</li>
+                        <li><i data-lucide="phone" class="inline-block w-4 h-4 mr-2"></i>011 947 2087</li>
+                        <li><i data-lucide="mail" class="inline-block w-4 h-4 mr-2"></i>school@paseo.org.za</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Scripture Verse</h3>
+                    <p class="text-blue-200 italic">"Train up a child in the way he should go; and when he is old, he will not depart from it."</p>
+                    <p class="text-sm mt-1">- Proverbs 22:6</p>
+                </div>
+            </div>
+            <div class="mt-8 border-t border-blue-800 pt-8 flex flex-col md:flex-row justify-between items-center text-center">
+                <p class="text-sm text-blue-200">&copy; <span id="year"></span> Paseo Preschool. All Rights Reserved.</p>
+                <div class="flex space-x-4 mt-4 md:mt-0">
+                    <a href="#" class="text-blue-200 hover:text-yellow-300"><i data-lucide="facebook"></i></a>
+                    <a href="#" class="text-blue-200 hover:text-yellow-300"><i data-lucide="instagram"></i></a>
+                    <a href="https://wa.me/27824688344" class="text-blue-200 hover:text-yellow-300"><i data-lucide="message-circle"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Classes | Paseo Preschool</title>
+    <meta name="description" content="Explore our classes at Paseo Preschool, from the Nursery (18 months) to Grade R (6 years). Each program is designed for age-appropriate, faith-based learning and development.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="index.html" class="flex-shrink-0">
+                <img src="https://res.cloudinary.com/dtwmyyf3b/image/upload/w_150,h_150,c_fill,ar_1:1/119730723_102336658294878_8814253001623805711_n_zn2u7y.jpg" alt="Paseo Preschool Logo" class="h-14 w-14 rounded-full">
+            </a>
+            <!-- Desktop Navigation -->
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="index.html" class="nav-link" data-page="index">Home</a>
+                <a href="about.html" class="nav-link" data-page="about">About Us</a>
+                <a href="classes.html" class="nav-link" data-page="classes">Classes</a>
+                <a href="parent-info.html" class="nav-link" data-page="parent-info">Parent Info</a>
+                <a href="gallery.html" class="nav-link" data-page="gallery">Gallery</a>
+                <a href="admissions.html" class="nav-link" data-page="admissions">Admissions</a>
+                <a href="contact.html" class="nav-link" data-page="contact">Contact</a>
+            </div>
+            <a href="contact.html" class="hidden md:block bg-blue-500 text-white px-5 py-2 rounded-full font-semibold hover:bg-blue-600 transition">Book a Visit</a>
+            <button id="mobile-menu-button" class="md:hidden">
+                <i data-lucide="menu" class="text-blue-600 h-7 w-7"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 bg-white z-[60] flex flex-col items-center justify-center transition-transform duration-300 ease-in-out transform translate-x-full">
+        <button id="close-menu-button" class="absolute top-6 right-6">
+            <i data-lucide="x" class="text-blue-600 h-8 w-8"></i>
+        </button>
+        <div class="flex flex-col text-center space-y-6">
+            <a href="index.html" class="text-2xl font-semibold nav-link" data-page="index">Home</a>
+            <a href="about.html" class="text-2xl font-semibold nav-link" data-page="about">About Us</a>
+            <a href="classes.html" class="text-2xl font-semibold nav-link" data-page="classes">Classes</a>
+            <a href="parent-info.html" class="text-2xl font-semibold nav-link" data-page="parent-info">Parent Info</a>
+            <a href="gallery.html" class="text-2xl font-semibold nav-link" data-page="gallery">Gallery</a>
+            <a href="admissions.html" class="text-2xl font-semibold nav-link" data-page="admissions">Admissions</a>
+            <a href="contact.html" class="text-2xl font-semibold nav-link" data-page="contact">Contact</a>
+            <a href="admissions.html" class="mt-8 block bg-yellow-400 text-white px-8 py-3 rounded-full font-semibold hover:bg-yellow-500 transition">Enroll Today</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- Page Header -->
+        <section class="bg-yellow-50 py-16">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-4xl font-bold text-yellow-800 scroll-animate">Our Learning Programs</h1>
+                <p class="text-lg text-gray-600 mt-2 scroll-animate" style="transition-delay: 100ms;">A Purposeful Path for Every Stage of Early Childhood</p>
+            </div>
+        </section>
+
+        <!-- Classes Grid -->
+        <section class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="grid md:grid-cols-2 gap-12">
+                    <!-- Nursery Card -->
+                    <div class="bg-white rounded-lg shadow-xl overflow-hidden flex flex-col scroll-animate">
+                        <img src="https://placehold.co/600x400/60a5fa/ffffff?text=Nursery" alt="Nursery Class" class="w-full h-56 object-cover">
+                        <div class="p-8 flex flex-col flex-grow">
+                            <h3 class="text-2xl font-bold text-blue-600">Nursery</h3>
+                            <p class="font-semibold text-gray-600 mb-4">18 months - 3 years</p>
+                            <p class="text-gray-600 mb-6 flex-grow">A gentle first step into learning, focusing on emotional security, guided play, and nurturing curiosity in a safe, loving space.</p>
+                            <a href="nursery.html" class="mt-auto inline-block bg-blue-500 text-white text-center px-6 py-3 rounded-full font-semibold hover:bg-blue-600 transition">View Class Details</a>
+                        </div>
+                    </div>
+                    <!-- Pre-Primary Card -->
+                    <div class="bg-white rounded-lg shadow-xl overflow-hidden flex flex-col scroll-animate" style="transition-delay: 100ms;">
+                        <img src="https://placehold.co/600x400/facc15/ffffff?text=Pre-Primary" alt="Pre-Primary Class" class="w-full h-56 object-cover">
+                        <div class="p-8 flex flex-col flex-grow">
+                            <h3 class="text-2xl font-bold text-yellow-600">Pre-Primary</h3>
+                            <p class="font-semibold text-gray-600 mb-4">3 - 4 years</p>
+                            <p class="text-gray-600 mb-6 flex-grow">Developing early literacy, motor coordination, and social confidence through engaging activities like singing, drawing, and outdoor play.</p>
+                            <a href="pre-primary.html" class="mt-auto inline-block bg-yellow-400 text-white text-center px-6 py-3 rounded-full font-semibold hover:bg-yellow-500 transition">View Class Details</a>
+                        </div>
+                    </div>
+                     <!-- Junior Preschool Card -->
+                    <div class="bg-white rounded-lg shadow-xl overflow-hidden flex flex-col scroll-animate" style="transition-delay: 200ms;">
+                        <img src="https://placehold.co/600x400/60a5fa/ffffff?text=Junior+Preschool" alt="Junior Preschool Class" class="w-full h-56 object-cover">
+                        <div class="p-8 flex flex-col flex-grow">
+                            <h3 class="text-2xl font-bold text-blue-600">Junior Preschool</h3>
+                            <p class="font-semibold text-gray-600 mb-4">4 - 5 years</p>
+                            <p class="text-gray-600 mb-6 flex-grow">Sparking creativity and early problem-solving skills. We introduce foundational phonics and numeracy in a fun, interactive way.</p>
+                            <a href="junior-preschool.html" class="mt-auto inline-block bg-blue-500 text-white text-center px-6 py-3 rounded-full font-semibold hover:bg-blue-600 transition">View Class Details</a>
+                        </div>
+                    </div>
+                    <!-- Grade R Card -->
+                    <div class="bg-white rounded-lg shadow-xl overflow-hidden flex flex-col scroll-animate" style="transition-delay: 300ms;">
+                        <img src="https://placehold.co/600x400/facc15/ffffff?text=Grade+R" alt="Grade R Class" class="w-full h-56 object-cover">
+                        <div class="p-8 flex flex-col flex-grow">
+                            <h3 class="text-2xl font-bold text-yellow-600">Grade R</h3>
+                            <p class="font-semibold text-gray-600 mb-4">5 - 6 years</p>
+                            <p class="text-gray-600 mb-6 flex-grow">Focused on school readiness, character formation, and Christian growth to equip children with the skills to excel in primary school.</p>
+                            <a href="grade-r.html" class="mt-auto inline-block bg-yellow-400 text-white text-center px-6 py-3 rounded-full font-semibold hover:bg-yellow-500 transition">View Class Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <!-- Footer -->
+    <footer class="bg-blue-900 text-white">
+        <div class="container mx-auto px-6 py-12">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Paseo Preschool</h3>
+                    <p class="text-blue-200">Nurturing young hearts and minds in a Christ-centred community.</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="hover:text-yellow-300">Home</a></li>
+                        <li><a href="about.html" class="hover:text-yellow-300">About Us</a></li>
+                        <li><a href="classes.html" class="hover:text-yellow-300">Classes</a></li>
+                        <li><a href="admissions.html" class="hover:text-yellow-300">Admissions</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Contact Us</h3>
+                    <ul class="space-y-2 text-blue-200">
+                        <li><i data-lucide="map-pin" class="inline-block w-4 h-4 mr-2"></i>Klipspruit West, JHB</li>
+                        <li><i data-lucide="phone" class="inline-block w-4 h-4 mr-2"></i>011 947 2087</li>
+                        <li><i data-lucide="mail" class="inline-block w-4 h-4 mr-2"></i>school@paseo.org.za</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Scripture Verse</h3>
+                    <p class="text-blue-200 italic">"Train up a child in the way he should go; and when he is old, he will not depart from it."</p>
+                    <p class="text-sm mt-1">- Proverbs 22:6</p>
+                </div>
+            </div>
+            <div class="mt-8 border-t border-blue-800 pt-8 flex flex-col md:flex-row justify-between items-center text-center">
+                <p class="text-sm text-blue-200">&copy; <span id="year"></span> Paseo Preschool. All Rights Reserved.</p>
+                <div class="flex space-x-4 mt-4 md:mt-0">
+                    <a href="#" class="text-blue-200 hover:text-yellow-300"><i data-lucide="facebook"></i></a>
+                    <a href="#" class="text-blue-200 hover:text-yellow-300"><i data-lucide="instagram"></i></a>
+                    <a href="https://wa.me/27824688344" class="text-blue-200 hover:text-yellow-300"><i data-lucide="message-circle"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
